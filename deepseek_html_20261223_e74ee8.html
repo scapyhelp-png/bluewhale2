@@ -1,0 +1,2288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BlueWhaleSpectrometer | Buy, Sell & Service Gold Testing Machines</title>
+<meta name="description" content="Buy new and second-hand gold testing XRF machines, sell your old machine, and get installation, calibration, repair and AMC services across India." />
+<link rel="icon" type="image/jpeg" href="whale-logo.jpg" />
+<style>
+  /* ============ RESET & VARIABLES ============ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #29a3ff;
+    --gold-light: #7ee0ff;
+    --gold-dark: #0b4ea2;
+    --silver: #d7e1ec;
+    --silver-bright: #f3f8ff;
+    --warm-gold: #e2b15b;
+    --dark: #0a0e13;
+    --dark-2: #10161f;
+    --dark-3: #182230;
+    --line: #243247;
+    --text: #eef4fa;
+    --muted: #93a5ba;
+    --white: #ffffff;
+    --green: #25d366;
+    --radius: 14px;
+    --shadow: 0 12px 34px rgba(0, 6, 18, .52);
+    --maxw: 1180px;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 86px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--dark);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    animation: pageFade .55s var(--ease) both;
+  }
+
+  @keyframes pageFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  ::selection {
+    background: rgba(41, 163, 255, .35);
+    color: #fff;
+  }
+
+  /* Smooth custom scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #070a0e; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #2a9df4, #0e5ec4);
+    border-radius: 999px;
+    border: 2px solid #070a0e;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #7ee0ff, #1b7ce8); }
+  html { scrollbar-width: thin; scrollbar-color: #29a3ff #070a0e; }
+
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+  ul { list-style: none; }
+  button, input, select, textarea { font: inherit; }
+  button, a { touch-action: manipulation; }
+  button { -webkit-tap-highlight-color: transparent; }
+
+  section[id] { scroll-margin-top: 86px; }
+
+  .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: 2px;
+  }
+
+  /* ============ BUTTONS ============ */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 26px; border-radius: 10px; border: 1px solid transparent;
+    font-weight: 700; font-size: .95rem; cursor: pointer;
+    transition:
+      transform .32s var(--ease),
+      box-shadow .32s var(--ease),
+      background .32s var(--ease),
+      color .32s var(--ease),
+      border-color .32s var(--ease);
+    white-space: nowrap;
+    will-change: transform;
+  }
+  .btn:active { transform: scale(.97); }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #e8f6ff 0%, #6fd6ff 36%, #1b7ce8 100%);
+    color: #041528;
+    box-shadow: 0 6px 22px rgba(30, 144, 255, .34);
+  }
+  .btn-gold:hover {
+    box-shadow: 0 10px 30px rgba(56, 189, 248, .48);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    background: transparent; color: var(--gold-light);
+    border-color: rgba(79, 209, 255, .58);
+  }
+  .btn-outline:hover { background: rgba(30, 144, 255, .13); border-color: var(--gold-light); }
+
+  .btn-ghost {
+    background: var(--dark-3); color: var(--text); border-color: var(--line);
+  }
+  .btn-ghost:hover { background: #213047; border-color: rgba(126, 224, 255, .38); }
+
+  .btn-block { width: 100%; }
+
+  /* ============ LANGUAGE SWITCHER ============ */
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--dark-3);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 2px;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+  .lang-btn {
+    padding: 5px 9px;
+    border-radius: 6px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 700;
+    font-size: .72rem;
+    letter-spacing: .2px;
+    cursor: pointer;
+    transition: background .25s var(--ease), color .25s var(--ease), box-shadow .25s var(--ease);
+    white-space: nowrap;
+    line-height: 1.2;
+  }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active {
+    background: linear-gradient(135deg, #9be8ff 0%, #2a9df4 52%, #0e5ec4 100%);
+    color: #041528;
+    box-shadow: 0 3px 10px rgba(30, 144, 255, .35);
+  }
+
+  /* ============ HEADER / NAV ============ */
+  header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(9, 13, 18, .86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(36, 50, 71, .85);
+    transition: background .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+  }
+  header.scrolled {
+    background: rgba(8, 12, 17, .97);
+    box-shadow: 0 4px 26px rgba(0, 4, 14, .65);
+    border-bottom-color: rgba(79, 209, 255, .22);
+  }
+
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    gap: 10px;
+  }
+
+  .logo {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 800; font-size: 1.08rem; letter-spacing: .3px;
+    color: var(--silver-bright);
+    flex-shrink: 0;
+    min-width: 0;
+  }
+  .logo-mark {
+    width: 42px; height: 42px; border-radius: 10px; flex: 0 0 auto;
+    background: #ffffff;
+    display: grid; place-items: center;
+    box-shadow: 0 4px 16px rgba(30, 144, 255, .42);
+    border: 1px solid rgba(180, 230, 255, .75);
+    overflow: hidden;
+    transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .logo:hover .logo-mark {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(56, 189, 248, .55);
+  }
+  .logo-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .logo span {
+    line-height: 1.12;
+    white-space: nowrap;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .logo span small {
+    display: block; font-size: .62rem; font-weight: 600;
+    color: var(--muted); letter-spacing: 1.4px; text-transform: uppercase;
+    line-height: 1; margin-top: 3px;
+  }
+
+  .nav-links {
+    display: flex; align-items: center; justify-content: center;
+    gap: 2px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .nav-links a {
+    padding: 8px 8px; border-radius: 8px; font-size: .84rem; font-weight: 600;
+    color: var(--muted);
+    transition: color .25s var(--ease), background .25s var(--ease);
+    white-space: nowrap;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold-light); background: rgba(30, 144, 255, .12); }
+
+  .nav-cta { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .nav-phone {
+    display: flex; align-items: center; gap: 7px;
+    font-weight: 700; font-size: .82rem; color: var(--gold-light);
+    white-space: nowrap;
+  }
+  .nav-cta .btn { padding: 10px 16px; font-size: .86rem; }
+
+  .hamburger {
+    display: none; width: 44px; height: 44px; border-radius: 10px;
+    background: var(--dark-3); border: 1px solid var(--line);
+    cursor: pointer; padding: 11px 10px;
+    flex-direction: column; justify-content: space-between;
+    transition: border-color .25s var(--ease), background .25s var(--ease);
+    flex: 0 0 auto;
+  }
+  .hamburger:hover { border-color: rgba(79, 209, 255, .55); background: #213047; }
+  .hamburger span { display: block; height: 2px; background: var(--gold-light); border-radius: 2px; transition: transform .32s var(--ease), opacity .25s var(--ease); }
+  .hamburger.open span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative; padding: 150px 0 90px; overflow: hidden;
+    background:
+      radial-gradient(700px 500px at 6% 22%, rgba(226, 177, 91, .12), transparent 62%),
+      radial-gradient(900px 520px at 84% 18%, rgba(30, 144, 255, .22), transparent 62%),
+      radial-gradient(700px 420px at 12% 88%, rgba(11, 78, 162, .18), transparent 60%),
+      linear-gradient(180deg, #0a0e13 0%, #101722 100%);
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(140, 195, 255, .045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(140, 195, 255, .045) 1px, transparent 1px);
+    background-size: 54px 54px;
+    mask-image: radial-gradient(ellipse at center, #000 20%, transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 78%);
+    pointer-events: none;
+  }
+  .hero .wrap { position: relative; z-index: 2; }
+
+  .hero-front-banner {
+    width: 100%;
+    margin-bottom: 48px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(126, 224, 255, .38);
+    box-shadow: 0 18px 50px rgba(0, 6, 18, .68), 0 0 34px rgba(30, 144, 255, .18);
+    background: #050c16;
+    position: relative;
+    aspect-ratio: 16 / 7.2;
+    max-height: 440px;
+    animation: fadeUp .9s var(--ease) both;
+  }
+  .hero-front-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+    display: block;
+    transition: transform 1.2s var(--ease);
+  }
+  .hero-front-banner:hover img { transform: scale(1.02); }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+    gap: clamp(32px, 4.6vw, 56px);
+    align-items: center;
+  }
+  .hero-grid > * { min-width: 0; }
+
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 15px; border-radius: 999px; font-size: .78rem; font-weight: 700;
+    background: rgba(30, 144, 255, .14); color: #b8ecff;
+    border: 1px solid rgba(79, 209, 255, .36); letter-spacing: .4px; text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1.35;
+    animation: fadeUp .75s .05s var(--ease) both;
+  }
+  .pill .dot {
+    width: 7px; height: 7px; border-radius: 50%; background: #4fd1ff;
+    box-shadow: 0 0 0 3px rgba(79, 209, 255, .22);
+    animation: pulse 2s infinite;
+    flex: 0 0 auto;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 3px rgba(79, 209, 255, .22); }
+    50% { box-shadow: 0 0 0 7px rgba(79, 209, 255, 0); }
+  }
+
+  .heading-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    animation: fadeUp .8s .1s var(--ease) both;
+  }
+  .heading-logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 6px;
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 28px rgba(30, 144, 255, .36), 0 0 0 1px rgba(126, 224, 255, .7);
+    transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .heading-logo:hover {
+    transform: translateY(-3px) rotate(-1deg);
+    box-shadow: 0 14px 34px rgba(56, 189, 248, .5), 0 0 0 1px rgba(126, 224, 255, .9);
+  }
+  .heading-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+  h1 {
+    font-size: clamp(1.85rem, 3.1vw, 2.75rem);
+    line-height: 1.15;
+    font-weight: 850;
+    letter-spacing: -.7px;
+    margin-bottom: 0;
+    color: var(--silver-bright);
+    flex: 1 1 300px;
+    min-width: 0;
+    text-wrap: balance;
+  }
+  h1 .gold {
+    background: linear-gradient(120deg, #ffffff 0%, #9be8ff 42%, #2388ff 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .hero p.lead {
+    font-size: 1.06rem; color: var(--muted); max-width: 560px; margin-bottom: 30px;
+    animation: fadeUp .85s .16s var(--ease) both;
+  }
+
+  .hero-btns {
+    display: flex; flex-wrap: wrap; gap: 13px; margin-bottom: 32px;
+    animation: fadeUp .9s .22s var(--ease) both;
+  }
+
+  .hero-trust {
+    display: flex; flex-wrap: wrap; gap: 24px;
+    animation: fadeUp .95s .28s var(--ease) both;
+  }
+  .hero-trust div { display: flex; align-items: center; gap: 9px; font-size: .86rem; color: var(--muted); font-weight: 600; }
+  .hero-trust .tick { color: #5fd8ff; font-weight: 900; }
+
+  .hero-card {
+    background: linear-gradient(160deg, #1b2637 0%, #0f1620 100%);
+    border: 1px solid var(--line); border-radius: 22px; padding: 26px;
+    box-shadow: var(--shadow); position: relative;
+    width: 100%;
+    max-width: 450px;
+    justify-self: end;
+    animation: fadeUp .9s .18s var(--ease) both;
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s var(--ease);
+  }
+  .hero-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(79, 209, 255, .42);
+    box-shadow: 0 18px 44px rgba(0, 8, 24, .65), 0 0 26px rgba(30, 144, 255, .12);
+  }
+  .hero-card::before {
+    content: ""; position: absolute; inset: -1px; border-radius: 22px; padding: 1px;
+    background: linear-gradient(140deg, rgba(126, 224, 255, .68), transparent 45%, rgba(226, 177, 91, .32));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
+  }
+  .machine-visual {
+    height: 190px; border-radius: 14px; margin-bottom: 20px;
+    background: linear-gradient(150deg, #203049, #0c121b);
+    border: 1px solid rgba(79, 209, 255, .2);
+    display: grid; place-items: center; position: relative; overflow: hidden;
+  }
+  .machine-visual::after {
+    content: ""; position: absolute; width: 260px; height: 260px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(30, 144, 255, .34), transparent 68%);
+    top: -70px; right: -70px;
+  }
+  .machine-visual .screen {
+    width: 132px; height: 92px; border-radius: 10px;
+    background: linear-gradient(160deg, #08172b, #102c4f);
+    border: 1.5px solid rgba(79, 209, 255, .62);
+    display: grid; place-items: center; position: relative; z-index: 2;
+    box-shadow: inset 0 0 24px rgba(56, 189, 248, .26), 0 0 24px rgba(30, 144, 255, .18);
+    transition: transform .5s var(--ease);
+  }
+  .hero-card:hover .screen { transform: scale(1.04); }
+  .machine-visual .screen span { font-size: 1.7rem; }
+  .machine-visual .base {
+    position: absolute; bottom: 30px; width: 190px; height: 12px; border-radius: 8px;
+    background: linear-gradient(90deg, rgba(226, 177, 91, .18), rgba(126, 224, 255, .72), rgba(226, 177, 91, .18));
+  }
+
+  .hero-card h3 { font-size: 1.08rem; margin-bottom: 6px; color: var(--silver-bright); }
+  .hero-card .sub { font-size: .84rem; color: var(--muted); margin-bottom: 18px; }
+
+  .spec-row { display: flex; justify-content: space-between; padding: 11px 0; border-bottom: 1px dashed rgba(36, 50, 71, .95); font-size: .87rem; }
+  .spec-row:last-of-type { border-bottom: 0; }
+  .spec-row span:first-child { color: var(--muted); }
+  .spec-row span:last-child { font-weight: 700; color: var(--text); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translate3d(0, 24px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+  }
+
+  /* ============ SECTION COMMON ============ */
+  section { padding: clamp(64px, 7vw, 88px) 0; }
+  .section-head { text-align: center; max-width: 720px; margin: 0 auto 52px; }
+  .section-tag {
+    display: inline-block; font-size: .74rem; font-weight: 800; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--gold-light); margin-bottom: 12px;
+  }
+  .section-head h2 {
+    font-size: clamp(1.6rem, 3vw, 2.35rem); letter-spacing: -.6px; line-height: 1.2;
+    margin-bottom: 14px; font-weight: 820; color: var(--silver-bright);
+    text-wrap: balance;
+  }
+  .section-head p { color: var(--muted); font-size: 1rem; }
+
+  .alt-bg {
+    background: linear-gradient(180deg, #0e1520, #090d13);
+    border-top: 1px solid rgba(36, 50, 71, .65);
+    border-bottom: 1px solid rgba(36, 50, 71, .65);
+  }
+
+  /* ============ STATS ============ */
+  .stats { padding: 0 0 86px; }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    background: linear-gradient(150deg, #182334, #0f1621);
+    border: 1px solid var(--line); border-radius: 18px; padding: 34px 26px;
+    box-shadow: 0 10px 28px rgba(0, 6, 18, .4);
+    transition: border-color .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .stats-grid:hover {
+    border-color: rgba(79, 209, 255, .35);
+    box-shadow: 0 14px 34px rgba(0, 6, 18, .55);
+  }
+  .stat { text-align: center; padding: 8px; border-right: 1px solid rgba(36, 50, 71, .9); }
+  .stat:last-child { border-right: 0; }
+  .stat b {
+    display: block; font-size: 1.95rem; font-weight: 850; letter-spacing: -1px;
+    background: linear-gradient(120deg, #eaf6ff 0%, #7ee0ff 45%, #2488ff 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .stat span { font-size: .82rem; color: var(--muted); font-weight: 600; }
+
+  /* ============ PRODUCT CARDS ============ */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+  .card {
+    background: linear-gradient(160deg, #172231, #0f1620);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition:
+      transform .42s var(--ease),
+      border-color .42s var(--ease),
+      box-shadow .42s var(--ease);
+    will-change: transform;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(79, 209, 255, .58);
+    box-shadow: 0 16px 40px rgba(0, 8, 24, .62), 0 0 24px rgba(30, 144, 255, .14);
+  }
+
+  .card-media {
+    height: 158px; position: relative; display: grid; place-items: center;
+    background: linear-gradient(150deg, #213149, #0c131d);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .card-media .icon {
+    font-size: 2.9rem;
+    filter: drop-shadow(0 4px 14px rgba(56, 189, 248, .42));
+    transition: transform .5s var(--ease);
+  }
+  .card:hover .card-media .icon { transform: scale(1.08); }
+  .badge {
+    position: absolute; top: 12px; left: 12px;
+    padding: 5px 11px; border-radius: 7px; font-size: .68rem; font-weight: 800;
+    letter-spacing: .7px; text-transform: uppercase;
+  }
+  .badge-new { background: rgba(56, 189, 248, .17); color: #7ee0ff; border: 1px solid rgba(79, 209, 255, .46); }
+  .badge-used { background: rgba(203, 213, 225, .14); color: #e2edf8; border: 1px solid rgba(203, 213, 225, .38); }
+  .badge-refurb { background: rgba(226, 177, 91, .16); color: #f4d08a; border: 1px solid rgba(226, 177, 91, .45); }
+
+  .card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+  .card-body h4 { font-size: 1.03rem; margin-bottom: 6px; font-weight: 780; color: var(--silver-bright); line-height: 1.35; }
+  .card-body .brand { font-size: .78rem; color: var(--gold-light); font-weight: 700; letter-spacing: .5px; margin-bottom: 12px; text-transform: uppercase; }
+
+  .card-specs { margin-bottom: 16px; flex: 1; }
+  .card-specs li { font-size: .855rem; color: var(--muted); padding: 5px 0 5px 18px; position: relative; }
+  .card-specs li::before {
+    content: "▸"; position: absolute; left: 0; color: var(--gold); font-size: .8rem;
+  }
+
+  .price-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(36, 50, 71, .95); }
+  .price-row .price { font-size: .95rem; font-weight: 800; color: var(--gold-light); }
+  .price-row .price small { display: block; font-size: .68rem; color: var(--muted); font-weight: 600; letter-spacing: .3px; }
+
+  /* ============ FILTER BAR ============ */
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 36px; }
+  .filter-btn {
+    padding: 9px 20px; border-radius: 999px; font-size: .85rem; font-weight: 700;
+    background: var(--dark-3); border: 1px solid var(--line); color: var(--muted);
+    cursor: pointer;
+    transition: color .28s var(--ease), border-color .28s var(--ease), background .28s var(--ease), box-shadow .28s var(--ease);
+  }
+  .filter-btn:hover { color: var(--text); border-color: rgba(79, 209, 255, .5); }
+  .filter-btn.active {
+    background: linear-gradient(135deg, #9be8ff 0%, #2a9df4 52%, #0e5ec4 100%);
+    color: #041528; border-color: transparent;
+    box-shadow: 0 5px 18px rgba(30, 144, 255, .4);
+  }
+
+  .no-results { text-align: center; color: var(--muted); padding: 40px 0; font-size: .95rem; display: none; }
+
+  /* ============ SELL FORM ============ */
+  .sell-wrap { display: grid; grid-template-columns: .95fr 1.05fr; gap: 46px; align-items: start; }
+
+  .sell-info h3 { font-size: 1.5rem; margin-bottom: 14px; letter-spacing: -.4px; color: var(--silver-bright); line-height: 1.3; }
+  .sell-info > p { color: var(--muted); margin-bottom: 26px; }
+
+  .steps { display: flex; flex-direction: column; gap: 18px; margin-bottom: 30px; }
+  .step { display: flex; gap: 15px; align-items: flex-start; }
+  .step-num {
+    flex: 0 0 auto; width: 34px; height: 34px; border-radius: 10px;
+    background: rgba(30, 144, 255, .14); border: 1px solid rgba(79, 209, 255, .4);
+    color: var(--gold-light); font-weight: 850; font-size: .9rem;
+    display: grid; place-items: center;
+  }
+  .step b { display: block; font-size: .96rem; margin-bottom: 2px; color: var(--silver-bright); line-height: 1.35; }
+  .step p { font-size: .87rem; color: var(--muted); }
+
+  .form-card {
+    background: linear-gradient(160deg, #172231, #0f1620);
+    border: 1px solid var(--line); border-radius: 18px; padding: 30px;
+    box-shadow: var(--shadow);
+    transition: border-color .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .form-card:hover { border-color: rgba(79, 209, 255, .3); }
+  .form-card h3 { font-size: 1.15rem; margin-bottom: 6px; color: var(--silver-bright); }
+  .form-card > p { font-size: .85rem; color: var(--muted); margin-bottom: 22px; }
+
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { display: flex; flex-direction: column; gap: 7px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: .8rem; font-weight: 700; color: var(--muted); letter-spacing: .3px; }
+  .field label .req { color: #f87171; }
+
+  .field input, .field select, .field textarea {
+    background: #0a111a; border: 1px solid var(--line); border-radius: 9px;
+    padding: 12px 14px; color: var(--text); font-size: .9rem; width: 100%;
+    transition: border-color .28s var(--ease), box-shadow .28s var(--ease), background .28s var(--ease);
+  }
+  .field textarea { resize: vertical; min-height: 92px; }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(56, 189, 248, .18);
+    background: #0b1320;
+  }
+  .field input::placeholder, .field textarea::placeholder { color: #5b6b7e; }
+  .field select { cursor: pointer; }
+
+  .file-note { font-size: .74rem; color: #5b6b7e; }
+
+  .form-msg {
+    display: none; margin-top: 18px; padding: 14px 16px; border-radius: 10px;
+    font-size: .88rem; font-weight: 600; line-height: 1.5;
+  }
+  .form-msg.ok { display: block; background: rgba(37,211,102,.12); border: 1px solid rgba(37,211,102,.4); color: #6ee7a0; }
+  .form-msg.err { display: block; background: rgba(248,113,113,.12); border: 1px solid rgba(248,113,113,.4); color: #fca5a5; }
+
+  /* ============ SERVICES ============ */
+  .service-card {
+    background: linear-gradient(160deg, #172231, #0f1620);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px;
+    transition: transform .42s var(--ease), border-color .42s var(--ease), box-shadow .42s var(--ease);
+    will-change: transform;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(79, 209, 255, .52);
+    box-shadow: 0 12px 30px rgba(0, 6, 18, .45);
+  }
+  .service-icon {
+    width: 50px; height: 50px; border-radius: 13px; margin-bottom: 16px;
+    background: rgba(30, 144, 255, .14); border: 1px solid rgba(79, 209, 255, .36);
+    display: grid; place-items: center; font-size: 1.45rem;
+    transition: transform .45s var(--ease), background .45s var(--ease);
+  }
+  .service-card:hover .service-icon {
+    transform: scale(1.07) rotate(-2deg);
+    background: rgba(30, 144, 255, .22);
+  }
+  .service-card h4 { font-size: 1.05rem; margin-bottom: 9px; color: var(--silver-bright); line-height: 1.35; }
+  .service-card p { font-size: .88rem; color: var(--muted); }
+
+  /* ============ WHY US ============ */
+  .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .why-item {
+    display: flex; gap: 14px; align-items: flex-start;
+    background: rgba(23, 34, 49, .72); border: 1px solid var(--line);
+    border-radius: 12px; padding: 20px;
+    transition: transform .35s var(--ease), border-color .35s var(--ease), background .35s var(--ease);
+  }
+  .why-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(79, 209, 255, .38);
+    background: rgba(23, 34, 49, .92);
+  }
+  .why-item .ic { font-size: 1.3rem; flex: 0 0 auto; }
+  .why-item b { display: block; font-size: .95rem; margin-bottom: 4px; color: var(--silver-bright); line-height: 1.35; }
+  .why-item p { font-size: .85rem; color: var(--muted); }
+
+  /* ============ CONTACT ============ */
+  .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .contact-card {
+    background: linear-gradient(160deg, #172231, #0f1620);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px; text-align: center;
+    transition: border-color .35s var(--ease), transform .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .contact-card:hover {
+    border-color: rgba(79, 209, 255, .55);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 6, 18, .4);
+  }
+  .contact-card .ic { font-size: 1.6rem; margin-bottom: 12px; }
+  .contact-card b { display: block; font-size: .82rem; text-transform: uppercase; letter-spacing: 1.2px; color: var(--gold-light); margin-bottom: 9px; }
+  .contact-card p, .contact-card a { font-size: .93rem; color: var(--text); font-weight: 600; word-break: break-word; }
+  .contact-card a:hover { color: var(--gold-light); }
+
+  /* ============ CTA BANNER ============ */
+  .cta-banner {
+    background:
+      radial-gradient(500px 240px at 10% 50%, rgba(226, 177, 91, .10), transparent 65%),
+      linear-gradient(135deg, rgba(30, 144, 255, .16), rgba(11, 78, 162, .07));
+    border: 1px solid rgba(79, 209, 255, .38); border-radius: 20px;
+    padding: 50px 40px; text-align: center;
+  }
+  .cta-banner h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); margin-bottom: 12px; letter-spacing: -.5px; color: var(--silver-bright); line-height: 1.25; }
+  .cta-banner p { color: var(--muted); max-width: 560px; margin: 0 auto 26px; }
+  .cta-banner .btn-row { display: flex; gap: 13px; justify-content: center; flex-wrap: wrap; }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: #070a0e; border-top: 1px solid var(--line);
+    padding: 54px 0 0; margin-top: 0;
+  }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 36px; padding-bottom: 40px; }
+  .footer-grid h5 { font-size: .8rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--gold-light); margin-bottom: 16px; font-weight: 800; }
+  .footer-grid p { font-size: .87rem; color: var(--muted); margin-bottom: 14px; }
+  .footer-grid li { margin-bottom: 10px; }
+  .footer-grid li a { font-size: .87rem; color: var(--muted); transition: color .25s var(--ease); word-break: break-word; }
+  .footer-grid li a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    border-top: 1px solid var(--line); padding: 22px 0;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    font-size: .82rem; color: #65758a;
+  }
+
+  /* ============ FLOATING WHATSAPP ============ */
+  .wa-float {
+    position: fixed; right: 20px; bottom: 20px; z-index: 999;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--green); display: grid; place-items: center;
+    box-shadow: 0 8px 26px rgba(37,211,102,.45);
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .wa-float:hover { transform: scale(1.09); box-shadow: 0 12px 32px rgba(37,211,102,.55); }
+  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+
+  /* ============ REVEAL ANIMATION ============ */
+  .reveal {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+    transition: opacity .75s var(--ease), transform .75s var(--ease);
+    will-change: opacity, transform;
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 1280px) {
+    .nav-phone { display: none; }
+  }
+
+  @media (max-width: 1100px) {
+    .nav-cta .btn { display: none; }
+  }
+
+  @media (max-width: 980px) {
+    .nav-links {
+      position: fixed; top: 70px; left: 0; right: 0;
+      background: #0a0e13; border-bottom: 1px solid var(--line);
+      flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0;
+      padding: 8px 16px 18px;
+      transform: translateY(-140%); transition: transform .36s var(--ease);
+      box-shadow: 0 18px 40px rgba(0,0,0,.65);
+      flex: none;
+      pointer-events: none;
+      z-index: 999;
+    }
+    .nav-links.open {
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .nav-links a {
+      padding: 13px 12px;
+      border-bottom: 1px solid rgba(36, 50, 71, .7);
+      font-size: .95rem;
+      text-align: left;
+    }
+    .nav-links a:last-child { border-bottom: 0; }
+    .hamburger { display: flex; }
+
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .hero { padding: 128px 0 64px; }
+    .hero-front-banner { aspect-ratio: 16 / 8; max-height: 380px; margin-bottom: 34px; }
+    .hero-card { justify-self: start; max-width: 520px; }
+    h1 { flex: 1 1 100%; }
+
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .sell-wrap { grid-template-columns: 1fr; gap: 30px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat { border-right: 0; }
+    .stats { padding: 0 0 64px; }
+  }
+
+  @media (max-width: 640px) {
+    html { scroll-padding-top: 74px; }
+    section[id] { scroll-margin-top: 74px; }
+
+    .wrap { padding: 0 16px; }
+    .nav { height: 64px; gap: 8px; }
+    .nav-links { top: 64px; padding: 6px 14px 16px; }
+    .nav-links a { padding: 13px 10px; }
+
+    .logo { font-size: 1rem; gap: 9px; }
+    .logo-mark { width: 40px; height: 40px; border-radius: 9px; }
+    .logo span small { font-size: .56rem; letter-spacing: 1.1px; }
+
+    .nav-cta { gap: 6px; }
+    .lang-switch { padding: 2px; }
+    .lang-btn { padding: 4px 7px; font-size: .66rem; }
+    .hamburger { width: 40px; height: 40px; padding: 10px 9px; border-radius: 9px; }
+    .hamburger.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .hero { padding: 104px 0 52px; }
+    .hero-front-banner {
+      aspect-ratio: 4 / 3;
+      max-height: 280px;
+      margin-bottom: 26px;
+      border-radius: 14px;
+    }
+    .hero-grid { gap: 28px; }
+
+    .pill {
+      font-size: .68rem;
+      padding: 6px 12px;
+      margin-bottom: 16px;
+      line-height: 1.35;
+      border-radius: 12px;
+    }
+    .pill .dot { width: 6px; height: 6px; }
+
+    .heading-row { gap: 10px; margin-bottom: 14px; }
+    .heading-logo { width: 54px; height: 54px; border-radius: 13px; padding: 5px; }
+    h1 { font-size: clamp(1.65rem, 7.2vw, 2.05rem); line-height: 1.18; letter-spacing: -.4px; }
+
+    .hero p.lead { font-size: .96rem; margin-bottom: 24px; max-width: 100%; }
+    .hero-btns { gap: 10px; margin-bottom: 24px; }
+    .btn { padding: 12px 20px; font-size: .9rem; }
+    .hero-btns .btn { width: 100%; }
+
+    .hero-trust { gap: 10px 16px; }
+    .hero-trust div { font-size: .8rem; gap: 7px; }
+
+    .hero-card { max-width: 100%; padding: 18px; border-radius: 18px; }
+    .machine-visual { height: 150px; margin-bottom: 16px; border-radius: 12px; }
+    .machine-visual .screen { width: 112px; height: 76px; }
+    .machine-visual .screen span { font-size: 1.45rem; }
+    .machine-visual .base { bottom: 22px; width: 150px; height: 10px; }
+    .hero-card h3 { font-size: 1rem; }
+    .hero-card .sub { font-size: .78rem; margin-bottom: 14px; }
+    .spec-row { padding: 9px 0; font-size: .82rem; }
+
+    section { padding: 54px 0; }
+    .section-head { margin-bottom: 34px; }
+    .section-tag { font-size: .68rem; letter-spacing: 1.6px; margin-bottom: 8px; }
+    .section-head h2 { font-size: clamp(1.4rem, 6vw, 1.75rem); margin-bottom: 10px; }
+    .section-head p { font-size: .92rem; }
+
+    .stats { padding: 0 0 52px; }
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 20px 14px;
+      border-radius: 16px;
+    }
+    .stat { padding: 6px 4px; }
+    .stat b { font-size: 1.5rem; }
+    .stat span { font-size: .72rem; line-height: 1.3; display: block; }
+
+    .grid-3 { grid-template-columns: 1fr; gap: 16px; }
+    .card { border-radius: 13px; }
+    .card-media { height: 138px; }
+    .card-media .icon { font-size: 2.35rem; }
+    .card-body { padding: 18px; }
+    .card-body h4 { font-size: .98rem; }
+    .card-body .brand { font-size: .72rem; margin-bottom: 10px; }
+    .card-specs { margin-bottom: 14px; }
+    .card-specs li { font-size: .82rem; padding: 4px 0 4px 16px; }
+    .price-row { padding-top: 12px; gap: 8px; }
+    .price-row .price { font-size: .88rem; }
+    .price-row .btn { padding: 9px 14px; font-size: .82rem; }
+
+    .filter-bar { gap: 8px; margin-bottom: 24px; }
+    .filter-btn { padding: 8px 14px; font-size: .8rem; }
+
+    .sell-wrap { gap: 26px; }
+    .sell-info h3 { font-size: 1.32rem; margin-bottom: 10px; }
+    .sell-info > p { font-size: .92rem; margin-bottom: 20px; }
+    .steps { gap: 14px; margin-bottom: 22px; }
+    .step { gap: 12px; }
+    .step-num { width: 30px; height: 30px; border-radius: 9px; font-size: .82rem; }
+    .step b { font-size: .92rem; }
+    .step p { font-size: .82rem; }
+    .sell-info .btn { width: 100%; }
+
+    .form-card { padding: 18px; border-radius: 16px; }
+    .form-card h3 { font-size: 1.05rem; }
+    .form-card > p { font-size: .82rem; margin-bottom: 16px; }
+    .form-grid { grid-template-columns: 1fr; gap: 12px; }
+    .field { gap: 6px; }
+    .field label { font-size: .76rem; }
+    .field input, .field select, .field textarea {
+      font-size: 16px; /* prevents iOS zoom on focus */
+      padding: 11px 12px;
+      border-radius: 8px;
+    }
+    .field textarea { min-height: 84px; }
+    .file-note { font-size: .7rem; }
+    .form-msg { font-size: .84rem; padding: 12px 14px; }
+
+    .service-card { padding: 20px; border-radius: 13px; }
+    .service-icon { width: 44px; height: 44px; border-radius: 11px; font-size: 1.3rem; margin-bottom: 14px; }
+    .service-card h4 { font-size: 1rem; }
+    .service-card p { font-size: .84rem; }
+
+    .why-grid { grid-template-columns: 1fr; gap: 12px; }
+    .why-item { padding: 16px; gap: 12px; border-radius: 11px; }
+    .why-item .ic { font-size: 1.15rem; }
+    .why-item b { font-size: .92rem; }
+    .why-item p { font-size: .82rem; }
+
+    .contact-grid { gap: 14px; }
+    .contact-card { padding: 22px 16px; border-radius: 13px; }
+    .contact-card .ic { font-size: 1.4rem; margin-bottom: 10px; }
+    .contact-card b { font-size: .76rem; margin-bottom: 7px; }
+    .contact-card p, .contact-card a { font-size: .88rem; }
+
+    .cta-banner { padding: 32px 18px; border-radius: 16px; }
+    .cta-banner h2 { font-size: 1.35rem; margin-bottom: 10px; }
+    .cta-banner p { font-size: .9rem; margin-bottom: 20px; }
+    .cta-banner .btn-row { flex-direction: column; gap: 10px; }
+    .cta-banner .btn-row .btn { width: 100%; }
+
+    footer { padding: 40px 0 0; }
+    .footer-grid { grid-template-columns: 1fr; gap: 24px; padding-bottom: 30px; }
+    .footer-grid h5 { font-size: .76rem; margin-bottom: 12px; }
+    .footer-grid p { font-size: .84rem; }
+    .footer-grid li { margin-bottom: 8px; }
+    .footer-grid li a { font-size: .84rem; }
+    .footer-grid .logo { font-size: .98rem; }
+    .footer-grid .logo-mark { width: 38px; height: 38px; }
+    .footer-bottom {
+      flex-direction: column;
+      gap: 8px;
+      padding: 18px 0;
+      font-size: .78rem;
+      text-align: center;
+    }
+
+    .wa-float { width: 52px; height: 52px; right: 14px; bottom: 14px; }
+    .wa-float svg { width: 26px; height: 26px; }
+
+    .reveal { transform: translate3d(0, 18px, 0); }
+    .reveal.in { transform: translate3d(0, 0, 0); }
+  }
+
+  @media (max-width: 420px) {
+    .wrap { padding: 0 14px; }
+    .nav { height: 62px; }
+    .nav-links { top: 62px; }
+    html { scroll-padding-top: 72px; }
+    section[id] { scroll-margin-top: 72px; }
+
+    .logo { font-size: .92rem; gap: 8px; }
+    .logo-mark { width: 37px; height: 37px; }
+    .logo span small { font-size: .52rem; letter-spacing: .9px; }
+    .lang-btn { padding: 4px 6px; font-size: .62rem; }
+    .hamburger { width: 38px; height: 38px; padding: 9px 8px; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .hero { padding: 96px 0 46px; }
+    .hero-front-banner { border-radius: 12px; margin-bottom: 22px; max-height: 250px; }
+    .heading-logo { width: 48px; height: 48px; border-radius: 12px; padding: 4px; }
+    h1 { font-size: clamp(1.5rem, 7vw, 1.9rem); }
+    .pill { font-size: .64rem; padding: 5px 10px; }
+
+    .stats-grid { gap: 10px; padding: 16px 10px; }
+    .stat b { font-size: 1.35rem; }
+    .stat span { font-size: .68rem; }
+
+    .card-body { padding: 16px; }
+    .price-row { flex-direction: column; align-items: stretch; gap: 10px; }
+    .price-row .btn { width: 100%; }
+
+    .form-card { padding: 16px; }
+    .cta-banner { padding: 28px 15px; }
+    .cta-banner h2 { font-size: 1.22rem; }
+
+    .footer-grid .logo { font-size: .9rem; }
+    .footer-grid .logo-mark { width: 34px; height: 34px; }
+
+    .wa-float { width: 48px; height: 48px; right: 12px; bottom: 12px; }
+    .wa-float svg { width: 24px; height: 24px; }
+  }
+
+  @media (max-width: 360px) {
+    .logo { font-size: .8rem; gap: 6px; }
+    .logo-mark { width: 32px; height: 32px; border-radius: 8px; }
+    .logo span { max-width: 118px; }
+    .logo span small { font-size: .46rem; letter-spacing: .5px; }
+    .lang-btn { padding: 3px 4px; font-size: .56rem; }
+    .hamburger { width: 36px; height: 36px; padding: 8px 7px; }
+    .nav-cta { gap: 4px; }
+    .nav { gap: 4px; }
+    .hero { padding: 90px 0 42px; }
+    h1 { font-size: 1.42rem; }
+    .heading-logo { width: 44px; height: 44px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: .001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#home" class="logo">
+        <div class="logo-mark">
+          <img src="whale-logo.jpg" alt="BlueWhaleSpectrometer Whale Logo" />
+        </div>
+        <span>BlueWhaleSpectrometer <small>Machines &amp; Service</small></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active" data-i18n="nav.home">Home</a>
+        <a href="#new" data-i18n="nav.new">New Machines</a>
+        <a href="#used" data-i18n="nav.used">Used Machines</a>
+        <a href="#sell" data-i18n="nav.sell">Sell Your Machine</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <span class="nav-phone">📞 +91 62044 09377</span>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+        <a href="#sell" class="btn btn-gold" data-i18n="nav.quote">Get Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="wrap">
+
+    <div class="hero-front-banner">
+      <img src="front-image.jpg" alt="BlueWhaleSpectrometer — Explore • Innovate • Grow" />
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="pill"><span class="dot"></span> <span data-i18n="hero.pill">New &amp; Second-Hand Gold Testing Machines</span></div>
+
+        <div class="heading-row">
+          <div class="heading-logo">
+            <img src="whale-logo.jpg" alt="BlueWhaleSpectrometer Logo" />
+          </div>
+          <h1 data-i18n="hero.h1" data-i18n-html="true">Buy, Sell &amp; <span class="gold">Service</span> Gold Testing XRF Machines</h1>
+        </div>
+
+        <p class="lead" data-i18n="hero.lead">
+          We supply new and refurbished XRF gold testing machines, buy back your old
+          equipment at fair prices, and provide installation, calibration, repair and
+          annual maintenance across India.
+        </p>
+        <div class="hero-btns">
+          <a href="#used" class="btn btn-gold" data-i18n="hero.btn1">View Available Machines</a>
+          <a href="#sell" class="btn btn-outline" data-i18n="hero.btn2">Sell Your Old Machine</a>
+        </div>
+        <div class="hero-trust">
+          <div><span class="tick">✓</span> <span data-i18n="hero.trust1">Certified &amp; Calibrated</span></div>
+          <div><span class="tick">✓</span> <span data-i18n="hero.trust2">On-Site Installation</span></div>
+          <div><span class="tick">✓</span> <span data-i18n="hero.trust3">Pan-India Service</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="machine-visual">
+          <div class="screen"><span>🔬</span></div>
+          <div class="base"></div>
+        </div>
+        <h3 data-i18n="hero.cardTitle">XRF Gold Testing Machine</h3>
+        <div class="sub" data-i18n="hero.cardSub">Non-destructive purity analysis • 24K to 9K</div>
+        <div class="spec-row"><span data-i18n="hero.detector">Detector</span><span data-i18n="hero.detectorVal">Si-PIN / SDD</span></div>
+        <div class="spec-row"><span data-i18n="hero.time">Analysis Time</span><span data-i18n="hero.timeVal">30 – 60 sec</span></div>
+        <div class="spec-row"><span data-i18n="hero.elements">Elements</span><span data-i18n="hero.elementsVal">Au, Ag, Cu, Pt, Pd</span></div>
+        <div class="spec-row"><span data-i18n="hero.condition">Condition</span><span style="color:#5fd8ff" data-i18n="hero.conditionVal">New &amp; Refurbished</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid reveal">
+      <div class="stat"><b>500+</b><span data-i18n="stats.1">Machines Supplied</span></div>
+      <div class="stat"><b>15+</b><span data-i18n="stats.2">Years Experience</span></div>
+      <div class="stat"><b>200+</b><span data-i18n="stats.3">Old Machines Bought</span></div>
+      <div class="stat"><b>24/7</b><span data-i18n="stats.4">Service Support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEW MACHINES ================= -->
+<section class="alt-bg" id="new">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="new.tag">Our Products</span>
+      <h2 data-i18n="new.title">New Gold Testing Machines</h2>
+      <p data-i18n="new.desc">Brand new XRF analysers with warranty, training and installation included. Prices on request.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="card-media">
+          <span class="badge badge-new" data-i18n="badge.new">New</span>
+          <span class="icon">🔬</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="new.c1.title">Desktop XRF Gold Analyser</h4>
+          <div class="brand" data-i18n="new.c1.brand">Entry Level • Model GX-100</div>
+          <ul class="card-specs">
+            <li data-i18n="new.c1.s1">Si-PIN detector, high accuracy</li>
+            <li data-i18n="new.c1.s2">Tests 24K to 9K gold in 45 sec</li>
+            <li data-i18n="new.c1.s3">18" touch screen display</li>
+            <li data-i18n="new.c1.s4">1 year warranty + training</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.getBestQuote">Get best quote</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Desktop XRF Gold Analyser GX-100" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <span class="badge badge-new" data-i18n="badge.new">New</span>
+          <span class="icon">⚗️</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="new.c2.title">Pro XRF Spectrometer</h4>
+          <div class="brand" data-i18n="new.c2.brand">Professional • Model GX-300</div>
+          <ul class="card-specs">
+            <li data-i18n="new.c2.s1">SDD detector for low detection limits</li>
+            <li data-i18n="new.c2.s2">Multi-element: Au, Ag, Cu, Pt, Pd</li>
+            <li data-i18n="new.c2.s3">Built-in printer &amp; report software</li>
+            <li data-i18n="new.c2.s4">2 year warranty + AMC option</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.getBestQuote">Get best quote</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Pro XRF Spectrometer GX-300" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <span class="badge badge-new" data-i18n="badge.new">New</span>
+          <span class="icon">💎</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="new.c3.title">Hallmarking Centre XRF</h4>
+          <div class="brand" data-i18n="new.c3.brand">Industrial • Model GX-500</div>
+          <ul class="card-specs">
+            <li data-i18n="new.c3.s1">BIS-compliant for hallmarking centres</li>
+            <li data-i18n="new.c3.s2">Fast batch testing mode</li>
+            <li data-i18n="new.c3.s3">Heavy-duty sample chamber</li>
+            <li data-i18n="new.c3.s4">Installation + consultancy included</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.getBestQuote">Get best quote</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Hallmarking Centre XRF GX-500" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USED MACHINES ================= -->
+<section id="used">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="used.tag">Pre-Owned Inventory</span>
+      <h2 data-i18n="used.title">Second-Hand &amp; Refurbished Machines</h2>
+      <p data-i18n="used.desc">Fully tested, calibrated and ready to use. Every machine comes with a service check and installation support.</p>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all" data-i18n="used.filterAll">All Machines</button>
+      <button class="filter-btn" data-filter="second" data-i18n="used.filterSecond">Second Hand</button>
+      <button class="filter-btn" data-filter="refurb" data-i18n="used.filterRefurb">Refurbished</button>
+    </div>
+
+    <div class="grid-3" id="usedGrid">
+      <div class="card reveal used-card" data-condition="second">
+        <div class="card-media">
+          <span class="badge badge-used" data-i18n="badge.second">Second Hand</span>
+          <span class="icon">🔬</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c1.title">XRF Gold Tester — 2021</h4>
+          <div class="brand" data-i18n="used.c1.brand">Model GX-100 • Good Condition</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c1.s1">Single owner, light usage</li>
+            <li data-i18n="used.c1.s2">New tube installed in 2024</li>
+            <li data-i18n="used.c1.s3">Calibration certificate included</li>
+            <li data-i18n="used.c1.s4">3 months service warranty</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Used XRF GX-100 (2021) — Second Hand" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal used-card" data-condition="refurb">
+        <div class="card-media">
+          <span class="badge badge-refurb" data-i18n="badge.refurb">Refurbished</span>
+          <span class="icon">⚗️</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c2.title">Pro XRF Spectrometer — 2019</h4>
+          <div class="brand" data-i18n="used.c2.brand">Model GX-300 • Fully Refurbished</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c2.s1">New detector &amp; power supply</li>
+            <li data-i18n="used.c2.s2">Software upgraded to latest</li>
+            <li data-i18n="used.c2.s3">6 months warranty</li>
+            <li data-i18n="used.c2.s4">Free installation &amp; training</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Refurbished XRF GX-300 (2019)" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal used-card" data-condition="second">
+        <div class="card-media">
+          <span class="badge badge-used" data-i18n="badge.second">Second Hand</span>
+          <span class="icon">💎</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c3.title">Hallmarking XRF — 2020</h4>
+          <div class="brand" data-i18n="used.c3.brand">Model GX-500 • Well Maintained</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c3.s1">From a closing hallmarking centre</li>
+            <li data-i18n="used.c3.s2">Complete with printer &amp; accessories</li>
+            <li data-i18n="used.c3.s3">Recently serviced &amp; calibrated</li>
+            <li data-i18n="used.c3.s4">3 months service warranty</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Used Hallmarking XRF GX-500 (2020)" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal used-card" data-condition="refurb">
+        <div class="card-media">
+          <span class="badge badge-refurb" data-i18n="badge.refurb">Refurbished</span>
+          <span class="icon">🔍</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c4.title">Compact XRF Analyser — 2022</h4>
+          <div class="brand" data-i18n="used.c4.brand">Model GX-150 • Refurbished</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c4.s1">Compact bench-top design</li>
+            <li data-i18n="used.c4.s2">New touchscreen fitted</li>
+            <li data-i18n="used.c4.s3">Ideal for jewellery shops</li>
+            <li data-i18n="used.c4.s4">6 months warranty</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Refurbished Compact XRF GX-150 (2022)" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal used-card" data-condition="second">
+        <div class="card-media">
+          <span class="badge badge-used" data-i18n="badge.second">Second Hand</span>
+          <span class="icon">⚙️</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c5.title">Industrial XRF Unit — 2018</h4>
+          <div class="brand" data-i18n="used.c5.brand">Model GX-400 • Working Condition</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c5.s1">Heavy-duty sample chamber</li>
+            <li data-i18n="used.c5.s2">Suited for bulk testing</li>
+            <li data-i18n="used.c5.s3">Serviced before dispatch</li>
+            <li data-i18n="used.c5.s4">3 months service warranty</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Used Industrial XRF GX-400 (2018)" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal used-card" data-condition="refurb">
+        <div class="card-media">
+          <span class="badge badge-refurb" data-i18n="badge.refurb">Refurbished</span>
+          <span class="icon">🛠️</span>
+        </div>
+        <div class="card-body">
+          <h4 data-i18n="used.c6.title">Desktop XRF — 2020</h4>
+          <div class="brand" data-i18n="used.c6.brand">Model GX-100 • Refurbished</div>
+          <ul class="card-specs">
+            <li data-i18n="used.c6.s1">Full strip-down &amp; rebuild</li>
+            <li data-i18n="used.c6.s2">New X-ray tube &amp; cables</li>
+            <li data-i18n="used.c6.s3">Fresh calibration report</li>
+            <li data-i18n="used.c6.s4">6 months warranty</li>
+          </ul>
+          <div class="price-row">
+            <div class="price"><span data-i18n="card.priceOnRequest">Price on request</span><small data-i18n="card.bestOffer">Best offer</small></div>
+            <button class="btn btn-gold quote-btn" data-machine="Refurbished Desktop XRF GX-100 (2020)" data-i18n="card.enquire">Enquire</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="no-results" id="noResults" data-i18n="used.noResults">No machines found for this filter. Please contact us for current stock.</p>
+  </div>
+</section>
+
+<!-- ================= SELL YOUR MACHINE ================= -->
+<section class="alt-bg" id="sell">
+  <div class="wrap">
+    <div class="sell-wrap">
+      <div class="sell-info reveal">
+        <span class="section-tag" data-i18n="sell.tag">We Buy Old Machines</span>
+        <h3 data-i18n="sell.title">Sell Your Old Gold Testing Machine</h3>
+        <p data-i18n="sell.desc">
+          Upgrade to a newer model — we buy second-hand XRF gold testing machines at fair
+          market prices. Share the details below and our team will get back with an offer
+          within 24 hours.
+        </p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div><b data-i18n="sell.step1.title">Share details</b><p data-i18n="sell.step1.desc">Fill the form with machine model, year and condition.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div><b data-i18n="sell.step2.title">Get an offer</b><p data-i18n="sell.step2.desc">We review and send you a price estimate within 24 hours.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div><b data-i18n="sell.step3.title">Free pickup &amp; payment</b><p data-i18n="sell.step3.desc">We arrange pickup and pay you on the spot.</p></div>
+          </div>
+        </div>
+
+        <a href="https://api.whatsapp.com/send?phone=916204409377&text=Hi%2C%20I%20want%20to%20sell%20my%20old%20gold%20testing%20machine."
+           target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="sell.chatWa">
+          💬 Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="form-card reveal">
+        <h3 data-i18n="form.title">Get Your Machine Valuation</h3>
+        <p data-i18n="form.required" data-i18n-html="true">Fields marked <span style="color:#f87171">*</span> are required.</p>
+
+        <form id="sellForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name"><span data-i18n="form.name">Full Name</span> <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Your name" data-i18n-placeholder="form.namePh" required />
+            </div>
+
+            <div class="field">
+              <label for="phone"><span data-i18n="form.phone">Mobile Number</span> <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit number" data-i18n-placeholder="form.phonePh" required />
+            </div>
+
+            <div class="field">
+              <label for="email" data-i18n="form.email">Email (optional)</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" data-i18n-placeholder="form.emailPh" />
+            </div>
+
+            <div class="field">
+              <label for="city"><span data-i18n="form.city">City</span> <span class="req">*</span></label>
+              <input type="text" id="city" name="city" placeholder="e.g. Mumbai" data-i18n-placeholder="form.cityPh" required />
+            </div>
+
+            <div class="field">
+              <label for="brand"><span data-i18n="form.brand">Machine Brand / Model</span> <span class="req">*</span></label>
+              <input type="text" id="brand" name="brand" placeholder="e.g. GX-300" data-i18n-placeholder="form.brandPh" required />
+            </div>
+
+            <div class="field">
+              <label for="year"><span data-i18n="form.year">Year of Purchase</span> <span class="req">*</span></label>
+              <input type="number" id="year" name="year" placeholder="e.g. 2020" data-i18n-placeholder="form.yearPh" min="1990" max="2026" required />
+            </div>
+
+            <div class="field">
+              <label for="condition"><span data-i18n="form.condition">Condition</span> <span class="req">*</span></label>
+              <select id="condition" name="condition" required>
+                <option value="" data-i18n="form.conditionPh">Select condition</option>
+                <option data-i18n="form.condition1">Excellent — like new</option>
+                <option data-i18n="form.condition2">Good — minor wear</option>
+                <option data-i18n="form.condition3">Average — needs service</option>
+                <option data-i18n="form.condition4">Not working — for parts</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="price" data-i18n="form.price">Expected Price (₹)</label>
+              <input type="text" id="price" name="price" placeholder="Optional" data-i18n-placeholder="form.pricePh" />
+            </div>
+
+            <div class="field full">
+              <label for="photos" data-i18n="form.photos">Upload Machine Photos</label>
+              <input type="file" id="photos" name="photos" accept="image/*" multiple />
+              <span class="file-note" data-i18n="form.photosNote">You can also send photos on WhatsApp after submitting.</span>
+            </div>
+
+            <div class="field full">
+              <label for="message" data-i18n="form.message">Additional Details</label>
+              <textarea id="message" name="message" placeholder="Accessories included, service history, reason for selling..." data-i18n-placeholder="form.messagePh"></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top:22px;">
+            <button type="submit" class="btn btn-gold btn-block" data-i18n="form.submit">Submit &amp; Get Offer</button>
+          </div>
+
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="services.tag">After-Sales Support</span>
+      <h2 data-i18n="services.title">Service &amp; Maintenance</h2>
+      <p data-i18n="services.desc">We keep your machine accurate and running — from installation to annual maintenance contracts.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="service-card reveal">
+        <div class="service-icon">📦</div>
+        <h4 data-i18n="services.c1.title">Installation &amp; Setup</h4>
+        <p data-i18n="services.c1.desc">On-site installation, software setup and sample testing demonstration at your location.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎯</div>
+        <h4 data-i18n="services.c2.title">Calibration</h4>
+        <p data-i18n="services.c2.desc">Precision calibration with certified standards to keep your readings accurate and compliant.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔧</div>
+        <h4 data-i18n="services.c3.title">Repair &amp; Breakdown</h4>
+        <p data-i18n="services.c3.desc">Fast diagnosis and repair for X-ray tubes, detectors, boards and power supplies.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📄</div>
+        <h4 data-i18n="services.c4.title">Annual Maintenance (AMC)</h4>
+        <p data-i18n="services.c4.desc">Yearly AMC plans with scheduled visits, priority support and spare-part coverage.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎓</div>
+        <h4 data-i18n="services.c5.title">Operator Training</h4>
+        <p data-i18n="services.c5.desc">Hands-on training for your staff on sample preparation, testing and report generation.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔄</div>
+        <h4 data-i18n="services.c6.title">Upgrade &amp; Buyback</h4>
+        <p data-i18n="services.c6.desc">Trade in your old machine and upgrade to a newer model with buyback value adjustment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="alt-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="why.tag">Why Choose Us</span>
+      <h2 data-i18n="why.title">Trusted by Jewellers &amp; Testing Labs</h2>
+      <p data-i18n="why.desc">Everything you need under one roof — sales, buyback and service.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <span class="ic">✅</span>
+        <div><b data-i18n="why.c1.title">Tested &amp; Calibrated Machines</b><p data-i18n="why.c1.desc">Every used machine is inspected and calibrated before dispatch.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="ic">💰</span>
+        <div><b data-i18n="why.c2.title">Fair Buyback Prices</b><p data-i18n="why.c2.desc">Transparent valuation based on model, year and condition.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="ic">🚚</span>
+        <div><b data-i18n="why.c3.title">Pan-India Delivery</b><p data-i18n="why.c3.desc">Safe packing and delivery to your doorstep anywhere in India.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="ic">🛡️</span>
+        <div><b data-i18n="why.c4.title">Warranty on Used Machines</b><p data-i18n="why.c4.desc">3 to 6 months service warranty depending on the machine.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="ic">⚡</span>
+        <div><b data-i18n="why.c5.title">Quick Response</b><p data-i18n="why.c5.desc">Enquiries answered within hours, service visits scheduled fast.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="ic">🤝</span>
+        <div><b data-i18n="why.c6.title">End-to-End Support</b><p data-i18n="why.c6.desc">From choosing a machine to training and AMC — we stay with you.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="contact.tag">Get In Touch</span>
+      <h2 data-i18n="contact.title">Contact Us</h2>
+      <p data-i18n="contact.desc">Have a question about a machine, a buyback, or a service visit? Reach out — we reply fast.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="ic">📞</div>
+        <b data-i18n="contact.call">Call Us</b>
+        <a href="tel:+916204409377">+91 62044 09377</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="ic">💬</div>
+        <b data-i18n="contact.whatsapp">WhatsApp</b>
+        <a href="https://api.whatsapp.com/send?phone=916204409377" target="_blank" rel="noopener noreferrer">+91 62044 09377</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="ic">✉️</div>
+        <b data-i18n="contact.email">Email</b>
+        <a href="mailto:scapy.help@gmail.com">scapy.help@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="cta-banner reveal" style="margin-top:44px;">
+      <h2 data-i18n="cta.title">Need a Machine Quote or Want to Sell Yours?</h2>
+      <p data-i18n="cta.desc">Send us your requirement and we'll get back with the best price and available stock.</p>
+      <div class="btn-row">
+        <a href="#sell" class="btn btn-gold" data-i18n="cta.sell">Sell Your Machine</a>
+        <a href="https://api.whatsapp.com/send?phone=916204409377&text=Hi%2C%20I%20need%20a%20quote%20for%20a%20gold%20testing%20machine."
+           target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="cta.wa">WhatsApp Enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo" style="margin-bottom:16px;">
+          <div class="logo-mark">
+            <img src="whale-logo.jpg" alt="BlueWhaleSpectrometer Whale Logo" />
+          </div>
+          <span>BlueWhaleSpectrometer <small>Machines &amp; Service</small></span>
+        </a>
+        <p data-i18n="footer.desc">Supplier of new and second-hand XRF gold testing machines, with buyback and complete after-sales service across India.</p>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.quickLinks">Quick Links</h5>
+        <ul>
+          <li><a href="#new" data-i18n="nav.new">New Machines</a></li>
+          <li><a href="#used" data-i18n="nav.used">Used Machines</a></li>
+          <li><a href="#sell" data-i18n="nav.sell">Sell Your Machine</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.services">Services</h5>
+        <ul>
+          <li><a href="#services" data-i18n="footer.install">Installation</a></li>
+          <li><a href="#services" data-i18n="footer.calibration">Calibration</a></li>
+          <li><a href="#services" data-i18n="footer.repair">Repair</a></li>
+          <li><a href="#services" data-i18n="footer.amc">AMC Plans</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <ul>
+          <li><a href="tel:+916204409377">📞 +91 62044 09377</a></li>
+          <li><a href="mailto:scapy.help@gmail.com">✉️ scapy.help@gmail.com</a></li>
+          <li><a href="https://api.whatsapp.com/send?phone=916204409377" target="_blank" rel="noopener noreferrer" data-i18n="footer.whatsapp">💬 WhatsApp Us</a></li>
+          <li style="color:#65758a;font-size:.87rem;" data-i18n="footer.hours">Mon – Sat, 10 AM – 7 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> BlueWhaleSpectrometer. All rights reserved.</span>
+      <span data-i18n="footer.tagline">Buy • Sell • Service Gold Testing Machines</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=916204409377&text=Hi%2C%20I%20want%20to%20enquire%20about%20gold%20testing%20machines."
+   target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.004 3C9.383 3 4 8.383 4 15.004c0 2.12.555 4.19 1.61 6.01L4 29l8.16-1.56a12.02 12.02 0 0 0 3.844.63c6.62 0 12.004-5.383 12.004-12.004C28.008 8.383 22.625 3 16.004 3zm0 21.85c-1.24 0-2.45-.24-3.59-.71l-.43-.17-4.84.93.94-4.72-.2-.44a9.83 9.83 0 0 1-1.14-4.74c0-5.44 4.43-9.87 9.87-9.87 5.44 0 9.87 4.43 9.87 9.87 0 5.44-4.43 9.85-9.87 9.85zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+  </svg>
+</a>
+
+<!-- ================= SCRIPTS ================= -->
+<script>
+(function () {
+  "use strict";
+
+  const translations = {
+    en: {
+      "nav.home": "Home",
+      "nav.new": "New Machines",
+      "nav.used": "Used Machines",
+      "nav.sell": "Sell Your Machine",
+      "nav.services": "Services",
+      "nav.contact": "Contact",
+      "nav.quote": "Get Quote",
+
+      "hero.pill": "New & Second-Hand Gold Testing Machines",
+      "hero.h1": 'Buy, Sell & <span class="gold">Service</span> Gold Testing XRF Machines',
+      "hero.lead": "We supply new and refurbished XRF gold testing machines, buy back your old equipment at fair prices, and provide installation, calibration, repair and annual maintenance across India.",
+      "hero.btn1": "View Available Machines",
+      "hero.btn2": "Sell Your Old Machine",
+      "hero.trust1": "Certified & Calibrated",
+      "hero.trust2": "On-Site Installation",
+      "hero.trust3": "Pan-India Service",
+      "hero.cardTitle": "XRF Gold Testing Machine",
+      "hero.cardSub": "Non-destructive purity analysis • 24K to 9K",
+      "hero.detector": "Detector",
+      "hero.detectorVal": "Si-PIN / SDD",
+      "hero.time": "Analysis Time",
+      "hero.timeVal": "30 – 60 sec",
+      "hero.elements": "Elements",
+      "hero.elementsVal": "Au, Ag, Cu, Pt, Pd",
+      "hero.condition": "Condition",
+      "hero.conditionVal": "New & Refurbished",
+
+      "stats.1": "Machines Supplied",
+      "stats.2": "Years Experience",
+      "stats.3": "Old Machines Bought",
+      "stats.4": "Service Support",
+
+      "new.tag": "Our Products",
+      "new.title": "New Gold Testing Machines",
+      "new.desc": "Brand new XRF analysers with warranty, training and installation included. Prices on request.",
+      "new.c1.title": "Desktop XRF Gold Analyser",
+      "new.c1.brand": "Entry Level • Model GX-100",
+      "new.c1.s1": "Si-PIN detector, high accuracy",
+      "new.c1.s2": "Tests 24K to 9K gold in 45 sec",
+      "new.c1.s3": '18" touch screen display',
+      "new.c1.s4": "1 year warranty + training",
+      "new.c2.title": "Pro XRF Spectrometer",
+      "new.c2.brand": "Professional • Model GX-300",
+      "new.c2.s1": "SDD detector for low detection limits",
+      "new.c2.s2": "Multi-element: Au, Ag, Cu, Pt, Pd",
+      "new.c2.s3": "Built-in printer & report software",
+      "new.c2.s4": "2 year warranty + AMC option",
+      "new.c3.title": "Hallmarking Centre XRF",
+      "new.c3.brand": "Industrial • Model GX-500",
+      "new.c3.s1": "BIS-compliant for hallmarking centres",
+      "new.c3.s2": "Fast batch testing mode",
+      "new.c3.s3": "Heavy-duty sample chamber",
+      "new.c3.s4": "Installation + consultancy included",
+
+      "used.tag": "Pre-Owned Inventory",
+      "used.title": "Second-Hand & Refurbished Machines",
+      "used.desc": "Fully tested, calibrated and ready to use. Every machine comes with a service check and installation support.",
+      "used.filterAll": "All Machines",
+      "used.filterSecond": "Second Hand",
+      "used.filterRefurb": "Refurbished",
+      "used.noResults": "No machines found for this filter. Please contact us for current stock.",
+      "used.c1.title": "XRF Gold Tester — 2021",
+      "used.c1.brand": "Model GX-100 • Good Condition",
+      "used.c1.s1": "Single owner, light usage",
+      "used.c1.s2": "New tube installed in 2024",
+      "used.c1.s3": "Calibration certificate included",
+      "used.c1.s4": "3 months service warranty",
+      "used.c2.title": "Pro XRF Spectrometer — 2019",
+      "used.c2.brand": "Model GX-300 • Fully Refurbished",
+      "used.c2.s1": "New detector & power supply",
+      "used.c2.s2": "Software upgraded to latest",
+      "used.c2.s3": "6 months warranty",
+      "used.c2.s4": "Free installation & training",
+      "used.c3.title": "Hallmarking XRF — 2020",
+      "used.c3.brand": "Model GX-500 • Well Maintained",
+      "used.c3.s1": "From a closing hallmarking centre",
+      "used.c3.s2": "Complete with printer & accessories",
+      "used.c3.s3": "Recently serviced & calibrated",
+      "used.c3.s4": "3 months service warranty",
+      "used.c4.title": "Compact XRF Analyser — 2022",
+      "used.c4.brand": "Model GX-150 • Refurbished",
+      "used.c4.s1": "Compact bench-top design",
+      "used.c4.s2": "New touchscreen fitted",
+      "used.c4.s3": "Ideal for jewellery shops",
+      "used.c4.s4": "6 months warranty",
+      "used.c5.title": "Industrial XRF Unit — 2018",
+      "used.c5.brand": "Model GX-400 • Working Condition",
+      "used.c5.s1": "Heavy-duty sample chamber",
+      "used.c5.s2": "Suited for bulk testing",
+      "used.c5.s3": "Serviced before dispatch",
+      "used.c5.s4": "3 months service warranty",
+      "used.c6.title": "Desktop XRF — 2020",
+      "used.c6.brand": "Model GX-100 • Refurbished",
+      "used.c6.s1": "Full strip-down & rebuild",
+      "used.c6.s2": "New X-ray tube & cables",
+      "used.c6.s3": "Fresh calibration report",
+      "used.c6.s4": "6 months warranty",
+
+      "badge.new": "New",
+      "badge.second": "Second Hand",
+      "badge.refurb": "Refurbished",
+
+      "card.priceOnRequest": "Price on request",
+      "card.getBestQuote": "Get best quote",
+      "card.bestOffer": "Best offer",
+      "card.enquire": "Enquire",
+
+      "sell.tag": "We Buy Old Machines",
+      "sell.title": "Sell Your Old Gold Testing Machine",
+      "sell.desc": "Upgrade to a newer model — we buy second-hand XRF gold testing machines at fair market prices. Share the details below and our team will get back with an offer within 24 hours.",
+      "sell.step1.title": "Share details",
+      "sell.step1.desc": "Fill the form with machine model, year and condition.",
+      "sell.step2.title": "Get an offer",
+      "sell.step2.desc": "We review and send you a price estimate within 24 hours.",
+      "sell.step3.title": "Free pickup & payment",
+      "sell.step3.desc": "We arrange pickup and pay you on the spot.",
+      "sell.chatWa": "💬 Chat on WhatsApp",
+
+      "form.title": "Get Your Machine Valuation",
+      "form.required": 'Fields marked <span style="color:#f87171">*</span> are required.',
+      "form.name": "Full Name",
+      "form.namePh": "Your name",
+      "form.phone": "Mobile Number",
+      "form.phonePh": "10-digit number",
+      "form.email": "Email (optional)",
+      "form.emailPh": "you@example.com",
+      "form.city": "City",
+      "form.cityPh": "e.g. Mumbai",
+      "form.brand": "Machine Brand / Model",
+      "form.brandPh": "e.g. GX-300",
+      "form.year": "Year of Purchase",
+      "form.yearPh": "e.g. 2020",
+      "form.condition": "Condition",
+      "form.conditionPh": "Select condition",
+      "form.condition1": "Excellent — like new",
+      "form.condition2": "Good — minor wear",
+      "form.condition3": "Average — needs service",
+      "form.condition4": "Not working — for parts",
+      "form.price": "Expected Price (₹)",
+      "form.pricePh": "Optional",
+      "form.photos": "Upload Machine Photos",
+      "form.photosNote": "You can also send photos on WhatsApp after submitting.",
+      "form.message": "Additional Details",
+      "form.messagePh": "Accessories included, service history, reason for selling...",
+      "form.submit": "Submit & Get Offer",
+
+      "services.tag": "After-Sales Support",
+      "services.title": "Service & Maintenance",
+      "services.desc": "We keep your machine accurate and running — from installation to annual maintenance contracts.",
+      "services.c1.title": "Installation & Setup",
+      "services.c1.desc": "On-site installation, software setup and sample testing demonstration at your location.",
+      "services.c2.title": "Calibration",
+      "services.c2.desc": "Precision calibration with certified standards to keep your readings accurate and compliant.",
+      "services.c3.title": "Repair & Breakdown",
+      "services.c3.desc": "Fast diagnosis and repair for X-ray tubes, detectors, boards and power supplies.",
+      "services.c4.title": "Annual Maintenance (AMC)",
+      "services.c4.desc": "Yearly AMC plans with scheduled visits, priority support and spare-part coverage.",
+      "services.c5.title": "Operator Training",
+      "services.c5.desc": "Hands-on training for your staff on sample preparation, testing and report generation.",
+      "services.c6.title": "Upgrade & Buyback",
+      "services.c6.desc": "Trade in your old machine and upgrade to a newer model with buyback value adjustment.",
+
+      "why.tag": "Why Choose Us",
+      "why.title": "Trusted by Jewellers & Testing Labs",
+      "why.desc": "Everything you need under one roof — sales, buyback and service.",
+      "why.c1.title": "Tested & Calibrated Machines",
+      "why.c1.desc": "Every used machine is inspected and calibrated before dispatch.",
+      "why.c2.title": "Fair Buyback Prices",
+      "why.c2.desc": "Transparent valuation based on model, year and condition.",
+      "why.c3.title": "Pan-India Delivery",
+      "why.c3.desc": "Safe packing and delivery to your doorstep anywhere in India.",
+      "why.c4.title": "Warranty on Used Machines",
+      "why.c4.desc": "3 to 6 months service warranty depending on the machine.",
+      "why.c5.title": "Quick Response",
+      "why.c5.desc": "Enquiries answered within hours, service visits scheduled fast.",
+      "why.c6.title": "End-to-End Support",
+      "why.c6.desc": "From choosing a machine to training and AMC — we stay with you.",
+
+      "contact.tag": "Get In Touch",
+      "contact.title": "Contact Us",
+      "contact.desc": "Have a question about a machine, a buyback, or a service visit? Reach out — we reply fast.",
+      "contact.call": "Call Us",
+      "contact.whatsapp": "WhatsApp",
+      "contact.email": "Email",
+      "cta.title": "Need a Machine Quote or Want to Sell Yours?",
+      "cta.desc": "Send us your requirement and we'll get back with the best price and available stock.",
+      "cta.sell": "Sell Your Machine",
+      "cta.wa": "WhatsApp Enquiry",
+
+      "footer.desc": "Supplier of new and second-hand XRF gold testing machines, with buyback and complete after-sales service across India.",
+      "footer.quickLinks": "Quick Links",
+      "footer.services": "Services",
+      "footer.contact": "Contact",
+      "footer.install": "Installation",
+      "footer.calibration": "Calibration",
+      "footer.repair": "Repair",
+      "footer.amc": "AMC Plans",
+      "footer.whatsapp": "💬 WhatsApp Us",
+      "footer.hours": "Mon – Sat, 10 AM – 7 PM",
+      "footer.tagline": "Buy • Sell • Service Gold Testing Machines"
+    },
+
+    hi: {
+      "nav.home": "होम",
+      "nav.new": "नई मशीनें",
+      "nav.used": "पुरानी मशीनें",
+      "nav.sell": "मशीन बेचें",
+      "nav.services": "सेवाएं",
+      "nav.contact": "संपर्क",
+      "nav.quote": "कोटेशन लें",
+
+      "hero.pill": "नई और पुरानी गोल्ड टेस्टिंग मशीनें",
+      "hero.h1": 'गोल्ड टेस्टिंग XRF मशीनें खरीदें, बेचें और <span class="gold">सर्विस</span> कराएं',
+      "hero.lead": "हम नई और रिफर्बिश्ड XRF गोल्ड टेस्टिंग मशीनें सप्लाई करते हैं, आपकी पुरानी मशीन सही दाम पर खरीदते हैं, और पूरे भारत में इंस्टॉलेशन, कैलिब्रेशन, रिपेयर और सालाना मेंटेनेंस की सुविधा देते हैं।",
+      "hero.btn1": "उपलब्ध मशीनें देखें",
+      "hero.btn2": "अपनी पुरानी मशीन बेचें",
+      "hero.trust1": "प्रमाणित और कैलिब्रेटेड",
+      "hero.trust2": "ऑन-साइट इंस्टॉलेशन",
+      "hero.trust3": "पैन-इंडिया सर्विस",
+      "hero.cardTitle": "XRF गोल्ड टेस्टिंग मशीन",
+      "hero.cardSub": "नॉन-डिस्ट्रक्टिव प्योरिटी एनालिसिस • 24K से 9K",
+      "hero.detector": "डिटेक्टर",
+      "hero.detectorVal": "Si-PIN / SDD",
+      "hero.time": "एनालिसिस समय",
+      "hero.timeVal": "30 – 60 सेकंड",
+      "hero.elements": "एलिमेंट्स",
+      "hero.elementsVal": "Au, Ag, Cu, Pt, Pd",
+      "hero.condition": "कंडीशन",
+      "hero.conditionVal": "नई और रिफर्बिश्ड",
+
+      "stats.1": "मशीनें सप्लाई",
+      "stats.2": "वर्षों का अनुभव",
+      "stats.3": "पुरानी मशीनें खरीदीं",
+      "stats.4": "सर्विस सपोर्ट",
+
+      "new.tag": "हमारे प्रोडक्ट्स",
+      "new.title": "नई गोल्ड टेस्टिंग मशीनें",
+      "new.desc": "ब्रांड न्यू XRF एनालाइजर — वारंटी, ट्रेनिंग और इंस्टॉलेशन के साथ। कीमत अनुरोध पर।",
+      "new.c1.title": "डेस्कटॉप XRF गोल्ड एनालाइजर",
+      "new.c1.brand": "एंट्री लेवल • मॉडल GX-100",
+      "new.c1.s1": "Si-PIN डिटेक्टर, हाई एक्यूरेसी",
+      "new.c1.s2": "45 सेकंड में 24K से 9K गोल्ड टेस्ट",
+      "new.c1.s3": '18" टच स्क्रीन डिस्प्ले',
+      "new.c1.s4": "1 साल वारंटी + ट्रेनिंग",
+      "new.c2.title": "प्रो XRF स्पेक्ट्रोमीटर",
+      "new.c2.brand": "प्रोफेशनल • मॉडल GX-300",
+      "new.c2.s1": "SDD डिटेक्टर, कम डिटेक्शन लिमिट",
+      "new.c2.s2": "मल्टी-एलिमेंट: Au, Ag, Cu, Pt, Pd",
+      "new.c2.s3": "बिल्ट-इन प्रिंटर और रिपोर्ट सॉफ्टवेयर",
+      "new.c2.s4": "2 साल वारंटी + AMC ऑप्शन",
+      "new.c3.title": "हॉलमार्किंग सेंटर XRF",
+      "new.c3.brand": "इंडस्ट्रियल • मॉडल GX-500",
+      "new.c3.s1": "हॉलमार्किंग सेंटर के लिए BIS-अनुरूप",
+      "new.c3.s2": "फास्ट बैच टेस्टिंग मोड",
+      "new.c3.s3": "हेवी-ड्यूटी सैंपल चैंबर",
+      "new.c3.s4": "इंस्टॉलेशन + कंसल्टेंसी शामिल",
+
+      "used.tag": "प्री-ओन्ड इन्वेंटरी",
+      "used.title": "सेकंड-हैंड और रिफर्बिश्ड मशीनें",
+      "used.desc": "पूरी तरह टेस्टेड, कैलिब्रेटेड और इस्तेमाल के लिए तैयार। हर मशीन के साथ सर्विस चेक और इंस्टॉलेशन सपोर्ट।",
+      "used.filterAll": "सभी मशीनें",
+      "used.filterSecond": "सेकंड हैंड",
+      "used.filterRefurb": "रिफर्बिश्ड",
+      "used.noResults": "इस फिल्टर के लिए कोई मशीन नहीं मिली। मौजूदा स्टॉक के लिए हमसे संपर्क करें।",
+      "used.c1.title": "XRF गोल्ड टेस्टर — 2021",
+      "used.c1.brand": "मॉडल GX-100 • अच्छी कंडीशन",
+      "used.c1.s1": "सिंगल ओनर, कम इस्तेमाल",
+      "used.c1.s2": "2024 में नया ट्यूब लगा",
+      "used.c1.s3": "कैलिब्रेशन सर्टिफिकेट शामिल",
+      "used.c1.s4": "3 महीने सर्विस वारंटी",
+      "used.c2.title": "प्रो XRF स्पेक्ट्रोमीटर — 2019",
+      "used.c2.brand": "मॉडल GX-300 • पूरी तरह रिफर्बिश्ड",
+      "used.c2.s1": "नया डिटेक्टर और पावर सप्लाई",
+      "used.c2.s2": "सॉफ्टवेयर लेटेस्ट वर्जन में अपग्रेड",
+      "used.c2.s3": "6 महीने वारंटी",
+      "used.c2.s4": "फ्री इंस्टॉलेशन और ट्रेनिंग",
+      "used.c3.title": "हॉलमार्किंग XRF — 2020",
+      "used.c3.brand": "मॉडल GX-500 • बढ़िया मेंटेनेंस",
+      "used.c3.s1": "बंद हो रहे हॉलमार्किंग सेंटर से",
+      "used.c3.s2": "प्रिंटर और एक्सेसरीज के साथ पूरा",
+      "used.c3.s3": "हाल ही में सर्विस और कैलिब्रेटेड",
+      "used.c3.s4": "3 महीने सर्विस वारंटी",
+      "used.c4.title": "कॉम्पैक्ट XRF एनालाइजर — 2022",
+      "used.c4.brand": "मॉडल GX-150 • रिफर्बिश्ड",
+      "used.c4.s1": "कॉम्पैक्ट बेंच-टॉप डिज़ाइन",
+      "used.c4.s2": "नया टचस्क्रीन लगा",
+      "used.c4.s3": "ज्वेलरी शॉप के लिए आइडियल",
+      "used.c4.s4": "6 महीने वारंटी",
+      "used.c5.title": "इंडस्ट्रियल XRF यूनिट — 2018",
+      "used.c5.brand": "मॉडल GX-400 • वर्किंग कंडीशन",
+      "used.c5.s1": "हेवी-ड्यूटी सैंपल चैंबर",
+      "used.c5.s2": "बल्क टेस्टिंग के लिए उपयुक्त",
+      "used.c5.s3": "डिस्पैच से पहले सर्विस",
+      "used.c5.s4": "3 महीने सर्विस वारंटी",
+      "used.c6.title": "डेस्कटॉप XRF — 2020",
+      "used.c6.brand": "मॉडल GX-100 • रिफर्बिश्ड",
+      "used.c6.s1": "पूरा स्ट्रिप-डाउन और रीबिल्ड",
+      "used.c6.s2": "नया X-ray ट्यूब और केबल",
+      "used.c6.s3": "फ्रेश कैलिब्रेशन रिपोर्ट",
+      "used.c6.s4": "6 महीने वारंटी",
+
+      "badge.new": "नई",
+      "badge.second": "सेकंड हैंड",
+      "badge.refurb": "रिफर्बिश्ड",
+
+      "card.priceOnRequest": "कीमत अनुरोध पर",
+      "card.getBestQuote": "बेहतरीन कोटेशन पाएं",
+      "card.bestOffer": "बेहतरीन ऑफर",
+      "card.enquire": "पूछताछ करें",
+
+      "sell.tag": "हम पुरानी मशीनें खरीदते हैं",
+      "sell.title": "अपनी पुरानी गोल्ड टेस्टिंग मशीन बेचें",
+      "sell.desc": "नए मॉडल पर अपग्रेड करें — हम सेकंड-हैंड XRF गोल्ड टेस्टिंग मशीनें सही बाजार भाव पर खरीदते हैं। नीचे डिटेल्स शेयर करें और हमारी टीम 24 घंटे में ऑफर के साथ संपर्क करेगी।",
+      "sell.step1.title": "डिटेल्स शेयर करें",
+      "sell.step1.desc": "फॉर्म में मशीन मॉडल, साल और कंडीशन भरें।",
+      "sell.step2.title": "ऑफर पाएं",
+      "sell.step2.desc": "हम रिव्यू करके 24 घंटे में कीमत का अनुमान भेजते हैं।",
+      "sell.step3.title": "फ्री पिकअप और पेमेंट",
+      "sell.step3.desc": "हम पिकअप की व्यवस्था करते हैं और मौके पर पेमेंट करते हैं।",
+      "sell.chatWa": "💬 WhatsApp पर चैट करें",
+
+      "form.title": "अपनी मशीन का वैल्यूएशन पाएं",
+      "form.required": '<span style="color:#f87171">*</span> वाले फील्ड ज़रूरी हैं।',
+      "form.name": "पूरा नाम",
+      "form.namePh": "आपका नाम",
+      "form.phone": "मोबाइल नंबर",
+      "form.phonePh": "10-अंकों का नंबर",
+      "form.email": "ईमेल (ऑप्शनल)",
+      "form.emailPh": "you@example.com",
+      "form.city": "शहर",
+      "form.cityPh": "जैसे मुंबई",
+      "form.brand": "मशीन ब्रांड / मॉडल",
+      "form.brandPh": "जैसे GX-300",
+      "form.year": "खरीद का साल",
+      "form.yearPh": "जैसे 2020",
+      "form.condition": "कंडीशन",
+      "form.conditionPh": "कंडीशन चुनें",
+      "form.condition1": "बेहतरीन — नई जैसी",
+      "form.condition2": "अच्छी — हल्की घिसाई",
+      "form.condition3": "औसत — सर्विस की ज़रूरत",
+      "form.condition4": "खराब — पार्ट्स के लिए",
+      "form.price": "अपेक्षित कीमत (₹)",
+      "form.pricePh": "ऑप्शनल",
+      "form.photos": "मशीन की फोटो अपलोड करें",
+      "form.photosNote": "सबमिट के बाद WhatsApp पर भी फोटो भेज सकते हैं।",
+      "form.message": "अतिरिक्त जानकारी",
+      "form.messagePh": "एक्सेसरीज, सर्विस हिस्ट्री, बेचने का कारण...",
+      "form.submit": "सबमिट करें और ऑफर पाएं",
+
+      "services.tag": "आफ्टर-सेल्स सपोर्ट",
+      "services.title": "सर्विस और मेंटेनेंस",
+      "services.desc": "हम आपकी मशीन को सटीक और चालू रखते हैं — इंस्टॉलेशन से लेकर सालाना मेंटेनेंस कॉन्ट्रैक्ट तक।",
+      "services.c1.title": "इंस्टॉलेशन और सेटअप",
+      "services.c1.desc": "आपकी लोकेशन पर ऑन-साइट इंस्टॉलेशन, सॉफ्टवेयर सेटअप और सैंपल टेस्टिंग डेमो।",
+      "services.c2.title": "कैलिब्रेशन",
+      "services.c2.desc": "सर्टिफाइड स्टैंडर्ड्स के साथ प्रिसिजन कैलिब्रेशन, जिससे रीडिंग सटीक और अनुरूप रहें।",
+      "services.c3.title": "रिपेयर और ब्रेकडाउन",
+      "services.c3.desc": "X-ray ट्यूब, डिटेक्टर, बोर्ड और पावर सप्लाई की तेज़ जांच और रिपेयर।",
+      "services.c4.title": "सालाना मेंटेनेंस (AMC)",
+      "services.c4.desc": "सालाना AMC प्लान — शेड्यूल्ड विज़िट, प्रायोरिटी सपोर्ट और स्पेयर पार्ट कवरेज।",
+      "services.c5.title": "ऑपरेटर ट्रेनिंग",
+      "services.c5.desc": "आपके स्टाफ के लिए सैंपल तैयारी, टेस्टिंग और रिपोर्ट बनाने की प्रैक्टिकल ट्रेनिंग।",
+      "services.c6.title": "अपग्रेड और बायबैक",
+      "services.c6.desc": "पुरानी मशीन एक्सचेंज करें और बायबैक वैल्यू एडजस्टमेंट के साथ नए मॉडल पर अपग्रेड करें।",
+
+      "why.tag": "हमें क्यों चुनें",
+      "why.title": "ज्वेलर्स और टेस्टिंग लैब्स का भरोसा",
+      "why.desc": "सब कुछ एक ही जगह — सेल, बायबैक और सर्विस।",
+      "why.c1.title": "टेस्टेड और कैलिब्रेटेड मशीनें",
+      "why.c1.desc": "हर पुरानी मशीन डिस्पैच से पहले जांची और कैलिब्रेट की जाती है।",
+      "why.c2.title": "सही बायबैक कीमत",
+      "why.c2.desc": "मॉडल, साल और कंडीशन के आधार पर पारदर्शी वैल्यूएशन।",
+      "why.c3.title": "पैन-इंडिया डिलीवरी",
+      "why.c3.desc": "पूरे भारत में सुरक्षित पैकिंग और आपके दरवाज़े तक डिलीवरी।",
+      "why.c4.title": "पुरानी मशीनों पर वारंटी",
+      "why.c4.desc": "मशीन के अनुसार 3 से 6 महीने सर्विस वारंटी।",
+      "why.c5.title": "तेज़ रिस्पॉन्स",
+      "why.c5.desc": "पूछताछ का जवाब कुछ ही घंटों में, सर्विस विज़िट जल्दी।",
+      "why.c6.title": "एंड-टू-एंड सपोर्ट",
+      "why.c6.desc": "मशीन चुनने से लेकर ट्रेनिंग और AMC तक — हम आपके साथ हैं।",
+
+      "contact.tag": "संपर्क करें",
+      "contact.title": "हमसे संपर्क करें",
+      "contact.desc": "मशीन, बायबैक या सर्विस विज़िट के बारे में सवाल है? संपर्क करें — हम जल्दी जवाब देते हैं।",
+      "contact.call": "कॉल करें",
+      "contact.whatsapp": "WhatsApp",
+      "contact.email": "ईमेल",
+      "cta.title": "मशीन का कोटेशन चाहिए या अपनी मशीन बेचनी है?",
+      "cta.desc": "अपनी ज़रूरत भेजें और हम बेहतरीन कीमत और उपलब्ध स्टॉक के साथ संपर्क करेंगे।",
+      "cta.sell": "अपनी मशीन बेचें",
+      "cta.wa": "WhatsApp पूछताछ",
+
+      "footer.desc": "नई और सेकंड-हैंड XRF गोल्ड टेस्टिंग मशीनों के सप्लायर, बायबैक और पूरे भारत में आफ्टर-सेल्स सर्विस के साथ।",
+      "footer.quickLinks": "क्विक लिंक्स",
+      "footer.services": "सेवाएं",
+      "footer.contact": "संपर्क",
+      "footer.install": "इंस्टॉलेशन",
+      "footer.calibration": "कैलिब्रेशन",
+      "footer.repair": "रिपेयर",
+      "footer.amc": "AMC प्लान",
+      "footer.whatsapp": "💬 WhatsApp करें",
+      "footer.hours": "सोम – शनि, सुबह 10 – शाम 7",
+      "footer.tagline": "गोल्ड टेस्टिंग मशीनें खरीदें • बेचें • सर्विस कराएं"
+    }
+  };
+
+  let currentLang = localStorage.getItem("bw_lang") || "en";
+  const langBtns = document.querySelectorAll(".lang-btn");
+
+  function updateLangButtons(lang) {
+    langBtns.forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+    });
+  }
+
+  function applyLanguage(lang) {
+    const dict = translations[lang];
+    if (!dict) return;
+
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key] === undefined) return;
+      if (el.getAttribute("data-i18n-html") === "true") {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key] !== undefined) el.placeholder = dict[key];
+    });
+
+    document.documentElement.lang = lang;
+    currentLang = lang;
+    updateLangButtons(lang);
+  }
+
+  langBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const lang = btn.getAttribute("data-lang");
+      if (lang === currentLang) return;
+      localStorage.setItem("bw_lang", lang);
+      applyLanguage(lang);
+    });
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const header = document.getElementById("header");
+  window.addEventListener("scroll", function () {
+    header.classList.toggle("scrolled", window.scrollY > 30);
+  }, { passive: true });
+
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("navLinks");
+
+  hamburger.addEventListener("click", function () {
+    hamburger.classList.toggle("open");
+    navLinks.classList.toggle("open");
+  });
+
+  navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      hamburger.classList.remove("open");
+      navLinks.classList.remove("open");
+    });
+  });
+
+  const sections = document.querySelectorAll("section[id]");
+  const navAnchors = navLinks.querySelectorAll("a");
+
+  function setActiveNav() {
+    let current = "";
+    sections.forEach(function (sec) {
+      if (window.scrollY >= sec.offsetTop - 140) current = sec.id;
+    });
+    navAnchors.forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("href") === "#" + current);
+    });
+  }
+  window.addEventListener("scroll", setActiveNav, { passive: true });
+  setActiveNav();
+
+  const revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  const filterBtns = document.querySelectorAll(".filter-btn");
+  const usedCards = document.querySelectorAll(".used-card");
+  const noResults = document.getElementById("noResults");
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+
+      const filter = btn.getAttribute("data-filter");
+      let visible = 0;
+
+      usedCards.forEach(function (card) {
+        const match = filter === "all" || card.getAttribute("data-condition") === filter;
+        card.style.display = match ? "flex" : "none";
+        if (match) visible++;
+      });
+
+      noResults.style.display = visible === 0 ? "block" : "none";
+    });
+  });
+
+  const quoteBtns = document.querySelectorAll(".quote-btn");
+  quoteBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const machine = btn.getAttribute("data-machine") || "a gold testing machine";
+      const brandField = document.getElementById("brand");
+      const messageField = document.getElementById("message");
+
+      if (brandField) brandField.value = machine;
+      if (messageField && !messageField.value) {
+        messageField.value = currentLang === "hi"
+          ? "मुझे इसके लिए कोटेशन चाहिए: " + machine
+          : "I would like a quote for: " + machine;
+      }
+
+      document.getElementById("sell").scrollIntoView({ behavior: "smooth" });
+      setTimeout(function () { brandField && brandField.focus(); }, 650);
+    });
+  });
+
+  const form = document.getElementById("sellForm");
+  const formMsg = document.getElementById("formMsg");
+
+  function showMsg(type, text) {
+    formMsg.className = "form-msg " + type;
+    formMsg.innerHTML = text;
+  }
+
+  function buildWhatsAppText(data) {
+    const isHi = currentLang === "hi";
+    const labels = isHi ? {
+      title: "नई मशीन सेल पूछताछ",
+      name: "नाम",
+      phone: "फोन",
+      email: "ईमेल",
+      city: "शहर",
+      machine: "मशीन",
+      year: "साल",
+      condition: "कंडीशन",
+      price: "अपेक्षित कीमत",
+      details: "डिटेल्स"
+    } : {
+      title: "New Machine Sell Enquiry",
+      name: "Name",
+      phone: "Phone",
+      email: "Email",
+      city: "City",
+      machine: "Machine",
+      year: "Year",
+      condition: "Condition",
+      price: "Expected Price",
+      details: "Details"
+    };
+
+    let text = labels.title + "%0A" + "-------------------------%0A";
+    text += labels.name + ": " + encodeURIComponent(data.name) + "%0A";
+    text += labels.phone + ": " + encodeURIComponent(data.phone) + "%0A";
+    if (data.email) text += labels.email + ": " + encodeURIComponent(data.email) + "%0A";
+    text += labels.city + ": " + encodeURIComponent(data.city) + "%0A";
+    text += labels.machine + ": " + encodeURIComponent(data.brand) + "%0A";
+    text += labels.year + ": " + encodeURIComponent(data.year) + "%0A";
+    text += labels.condition + ": " + encodeURIComponent(data.condition) + "%0A";
+    if (data.price) text += labels.price + ": " + encodeURIComponent(data.price) + "%0A";
+    if (data.message) text += labels.details + ": " + encodeURIComponent(data.message) + "%0A";
+    return text;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const city = document.getElementById("city").value.trim();
+    const brand = document.getElementById("brand").value.trim();
+    const year = document.getElementById("year").value.trim();
+    const condition = document.getElementById("condition").value;
+
+    const isHi = currentLang === "hi";
+
+    if (!name || !phone || !city || !brand || !year || !condition) {
+      showMsg("err", isHi
+        ? "⚠️ कृपया * वाले सभी ज़रूरी फील्ड भरें।"
+        : "⚠️ Please fill in all required fields marked with *.");
+      return;
+    }
+
+    if (!/^[0-9]{10}$/.test(phone.replace(/\D/g, "").slice(-10))) {
+      showMsg("err", isHi
+        ? "⚠️ कृपया सही 10-अंकों का मोबाइल नंबर डालें।"
+        : "⚠️ Please enter a valid 10-digit mobile number.");
+      return;
+    }
+
+    const email = document.getElementById("email").value.trim();
+    const price = document.getElementById("price").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const waText = buildWhatsAppText({ name, phone, email, city, brand, year, condition, price, message });
+    const waUrl = "https://api.whatsapp.com/send?phone=916204409377&text=" + waText;
+
+    const successPrefix = isHi
+      ? "✅ धन्यवाद, <b>" + name + "</b>! आपकी जानकारी दर्ज हो गई है।<br>WhatsApp खोला जा रहा है...<br><br>"
+      : "✅ Thank you, <b>" + name + "</b>! Your details have been recorded.<br>Opening WhatsApp to send your details...<br><br>";
+
+    const openWaLabel = isHi ? "💬 WhatsApp खोलें" : "💬 Open WhatsApp";
+
+    showMsg(
+      "ok",
+      successPrefix +
+      '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" ' +
+      'style="display:inline-block;margin-top:6px;padding:10px 18px;background:#25d366;' +
+      'color:#fff;border-radius:8px;font-weight:700;text-decoration:none;">' +
+      openWaLabel + '</a>'
+    );
+
+    setTimeout(function () {
+      window.open(waUrl, "_blank");
+    }, 300);
+
+    form.reset();
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener("click", function (e) {
+      const targetId = this.getAttribute("href");
+      if (targetId === "#" || targetId.length < 2) return;
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        window.scrollTo({
+          top: target.offsetTop - 70,
+          behavior: "smooth"
+        });
+      }
+    });
+  });
+
+  applyLanguage(currentLang);
+})();
+</script>
+
+</body>
+</html>
